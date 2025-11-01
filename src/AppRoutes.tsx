@@ -5,6 +5,7 @@ import Signup from "./Pages/Signup";
 import Home from "./Pages/Home";
 import ResetPassword from "./Pages/ResetPassword";
 import NotFound from "./Pages/NotFound";
+import AboutUs from "./Pages/AboutUs";
 
 const AppRoutes: React.FC = () => {
   return (
@@ -14,6 +15,7 @@ const AppRoutes: React.FC = () => {
         <Route path="/login" element={<Login />} />
         <Route path="/signup" element={<Signup />} />
         <Route path="/reset" element={<ResetPassword />} />
+        <Route path="/about_us" element={<AboutUs />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </>
