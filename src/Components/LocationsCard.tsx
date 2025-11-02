@@ -1,11 +1,8 @@
-import React from "react";
 import { GoLocation } from "react-icons/go";
 import locations from "./locations";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper/modules";
 import "swiper/css";
-import "swiper/css/navigation";
-import "swiper/css/pagination";
 
 const LocationsCard: React.FC = () => {
   return (
@@ -32,7 +29,7 @@ const LocationsCard: React.FC = () => {
             <div className="text-lg md:text-xl font-bold pt-4 text-gray-300">
               {location.title}
             </div>
-            <div className="p-4 flex justify-center gap-1  text-gray-400">
+            <div className="p-4 flex justify-center gap-1 text-gray-400">
               <GoLocation className="size-6" /> {location.address}
             </div>
             <button className="w-full bg-[#2d2d2d] hover:bg-blue-700 transition-all p-2 cursor-pointer">
